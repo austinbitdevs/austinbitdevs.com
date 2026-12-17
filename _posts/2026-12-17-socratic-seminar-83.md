@@ -26,6 +26,9 @@ meetup: https://www.meetup.com/austin-computer-club/events/317610675/
 - 12 Dec 2026 [Why Bitcoin needs to move off secp256k1 quickly - Tim Ruffing](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588#footnote-10179-4)
 - 12 Dec 2026 [Bitcoin doom clock - Sjors](https://git.sprovoost.nl/bitcoin-doom-clock)
 - 13 Dec 2026 [Golditree - Orlovsky](https://golditree.org/)
+- 15 Dec 2026 [Paul Miller claims to have found attack at 2^107 + 2^hidden work](https://x.com/paulmillr/status/2132996184528531848)
+- 16 Dec 2026 [Some Progress on the Discrete Logarithm Problem](https://www.kaiyizhang.com/articles/discrete-logarithms.html)
+- 16 Dec 2026 [Elliptic Curve Discrete Logarithms in L(1/2,2) Time](https://hexagonmath.org/2612.03048v1)
 
 # Vulnerabilities
 - [Ledger wallet software has nonce reuse problem for some taproot wallets](https://stacker.news/items/1629136) - [Wizardsardine postmortem](https://wizardsardine.com/blog/ledger-taproot-nonce-flaw/)
